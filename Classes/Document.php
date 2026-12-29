@@ -130,7 +130,7 @@ class Document
 
         $this->view->getRequest()?->setControllerPackageKey($this->package);
 
-        return $this->view->render();
+        return (string)$this->view->render();
     }
 
     public function setOptionsByViewHelper(PdfGeneratorInterface $generator): void
